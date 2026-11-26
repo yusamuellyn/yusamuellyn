@@ -112,7 +112,7 @@ I'm a Computer Science student at **Binghamton University** (GPA: 3.54) building
 
 | Project | Description | Stack |
 |---|---|---|
-| **StutterSong** | App that records a user reading a prompt, scores stutter severity with a PyTorch CNN trained on SEP-28k, and assigns practice songs by BPM from a 100+ song catalog across 4 severity levels | Python, PyTorch, Flask, Next.js, Tailwind CSS, Firebase |
+| [StutterSong](https://github.com/yusamuellyn/Stutter-Song) | App that records a user reading a prompt, scores stutter severity with a PyTorch CNN trained on SEP-28k, and assigns practice songs by BPM from a 100+ song catalog across 4 severity levels | Python, PyTorch, Flask, Next.js, Tailwind CSS, Firebase |
 | [Justab](https://github.com/yusamuellyn/Justab) | iOS app that scans receipts and splits costs via party codes for groups of 20+, with a Tesseract OCR pipeline extracting line items at 95% accuracy and a FastAPI backend for real-time party and item management | React Native, TypeScript, FastAPI, Supabase, PostgreSQL, Tesseract OCR |
 
 ### Hackathon Projects
@@ -121,6 +121,7 @@ I'm a Computer Science student at **Binghamton University** (GPA: 3.54) building
 |---|---|---|---|
 | [Faro](https://github.com/yoavmuscal/Faro) | YHack 2026 | iOS app that gives small business owners a full insurance coverage analysis in under two minutes, from a form or voice interview | Swift, SwiftUI, Python, FastAPI, LangGraph, Gemini, ElevenLabs, MongoDB Atlas, Auth0 |
 | [MemeArena](https://github.com/yusamuellyn/HopHacks-2026-MemeArena) ([Live](https://hop-hacks-2026-meme-arena.vercel.app)) | HopHacks 2026 | Full-stack web app that pulls meme data from Twitter and compares memes head-to-head | Python, FastAPI, React, Vite, Vercel |
+| [Blindspot](https://github.com/yusamuellyn/Blindspot) | HackPrinceton 2026 | Hackathon project (fork of the team repo) | Python |
 
 ### Web & Software Development
 
