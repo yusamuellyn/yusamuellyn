@@ -121,7 +121,7 @@ I'm a Computer Science student at **Binghamton University** (GPA: 3.54) building
 |---|---|---|---|
 | [Faro](https://github.com/yoavmuscal/Faro) | YHack 2026 | iOS app that gives small business owners a full insurance coverage analysis in under two minutes, from a form or voice interview | Swift, SwiftUI, Python, FastAPI, LangGraph, Gemini, ElevenLabs, MongoDB Atlas, Auth0 |
 | [MemeArena](https://github.com/yusamuellyn/HopHacks-2026-MemeArena) ([Live](https://hop-hacks-2026-meme-arena.vercel.app)) | HopHacks 2026 | Full-stack web app that pulls meme data from Twitter and compares memes head-to-head | Python, FastAPI, React, Vite, Vercel |
-| [Blindspot](https://github.com/yusamuellyn/Blindspot) | HackPrinceton Fall 2026 | Pick your county, see your biggest sustainability gaps, the local sites that could fix them, and how to pay for it| Python |
+| [Blindspot](https://github.com/yusamuellyn/Blindspot) | HackPrinceton Fall 2026 | Pick your county, see your biggest sustainability gaps, the local sites that could fix them, and how to pay for it| Python, FastAPI, React |
 
 ### Web & Software Development
 
